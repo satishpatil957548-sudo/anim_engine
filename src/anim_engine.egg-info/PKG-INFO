@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: anim_engine
+Version: 0.1.0
+Summary: Bezier and rendering library for animations
+Author: Satish Patil
+Keywords: cairo,bezier,animation
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: pycairo
+Requires-Dist: numpy
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
+Dynamic: license-file

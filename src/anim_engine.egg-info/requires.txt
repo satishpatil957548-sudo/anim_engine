@@ -1,0 +1,7 @@
+pycairo
+numpy
+
+[dev]
+pytest
+black
+mypy
